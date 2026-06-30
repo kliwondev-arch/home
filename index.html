@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Official home page for kliwondev-arch - developer profile, open source repositories, and interactive Arch Linux terminal simulation.">
+    <meta name="author" content="kliwondev-arch">
+    <title>kliwondev-arch (Kliwon Dev) · GitHub</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="nav-logo">
+                    <i class="fa-brands fa-github fa-2x"></i>
+                </a>
+                <div class="nav-search-container">
+                    <div class="nav-search-wrapper">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" placeholder="Type / to search or jump to..." id="global-search"
+                            autocomplete="off">
+                        <span class="search-slash">/</span>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Pull requests</a></li>
+                    <li><a href="#">Issues</a></li>
+                    <li><a href="#">Codespaces</a></li>
+                    <li><a href="#">Marketplace</a></li>
+                    <li><a href="#">Explore</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-icon-link" aria-label="Notifications">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="notification-badge"></span>
+                </a>
+                <a href="#" class="nav-icon-link" id="create-new" aria-label="Create new repository or gist">
+                    <i class="fa-solid fa-plus"></i> <i class="fa-solid fa-caret-down dropdown-arrow"></i>
+                </a>
+                <div class="nav-profile">
+                    <img src="avatar.png" alt="kliwondev-arch avatar" class="nav-avatar">
+                    <i class="fa-solid fa-caret-down dropdown-arrow"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <div class="layout-wrapper">
+            <!-- Sidebar (Profile Information) -->
+            <aside class="profile-sidebar">
+                <div class="avatar-container">
+                    <img src="avatar.png" alt="kliwondev-arch Avatar" class="profile-avatar" id="profile-avatar">
+                    <div class="status-badge" title="Status: Coding away...">
+                        <span class="status-emoji">💻</span>
+                        <span class="status-text">Coding...</span>
+                    </div>
+                </div>
+
+                <h1 class="profile-names">
+                    <span class="name">Kliwon Dev</span>
+                    <span class="username">kliwondev-arch</span>
+                </h1>
+
+                <div class="profile-bio">
+                    <p>Arch Linux Enthusiast | Fullstack Developer | Open Source Builder. Crafting clean code and
+                        minimalist systems.</p>
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn btn-primary" id="btn-follow">Follow</button>
+                    <button class="btn btn-secondary" id="btn-sponsor">
+                        <i class="fa-regular fa-heart heart-icon"></i> Sponsor
+                    </button>
+                    <button class="btn btn-secondary btn-icon" id="btn-more">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </button>
+                </div>
+
+                <div class="profile-stats">
+                    <a href="#" class="stat-link">
+                        <i class="fa-solid fa-users icon-muted"></i>
+                        <strong class="stat-count">1.3k</strong> followers
+                    </a>
+                    <span class="dot-separator">•</span>
+                    <a href="#" class="stat-link">
+                        <strong class="stat-count">84</strong> following
+                    </a>
+                </div>
+
+                <ul class="profile-details">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Indonesia</span>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-envelope"></i>
+                        <a href="mailto:kliwondev@gmail.com">kliwondev@gmail.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-link"></i>
+                        <a href="https://kliwondev.github.io" target="_blank"
+                            rel="noopener noreferrer">kliwondev.github.io</a>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <a href="https://x.com/kliwondev" target="_blank" rel="noopener noreferrer">@kliwondev</a>
+                    </li>
+                </ul>
+
+                <hr class="sidebar-divider">
+
+                <div class="sidebar-orgs">
+                    <h2>Organizations</h2>
+                    <div class="org-logos">
+                        <div class="org-badge" title="Arch Linux Contributor">
+                            <i class="fa-brands fa-linux arch-badge-icon"></i>
+                        </div>
+                        <div class="org-badge" title="Git/Open Source Member">
+                            <i class="fa-brands fa-git-alt git-badge-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <section class="content-area">
+                <!-- Navigation Tabs (Stuck to top when scrolling) -->
+                <header class="content-header">
+                    <nav class="tabs-nav" aria-label="User profile tabs">
+                        <button class="tab-btn active" data-tab="overview">
+                            <i class="fa-regular fa-book-open"></i> Overview
+                        </button>
+                        <button class="tab-btn" data-tab="repositories">
+                            <i class="fa-regular fa-bookmark"></i> Repositories
+                            <span class="counter" id="repo-count-badge">8</span>
+                        </button>
+                        <button class="tab-btn" data-tab="terminal">
+                            <i class="fa-solid fa-terminal"></i> Arch Terminal
+                            <span class="active-pulse"></span>
+                        </button>
+                        <button class="tab-btn" data-tab="activity">
+                            <i class="fa-solid fa-chart-line"></i> Activity
+                        </button>
+                    </nav>
+                </header>
+
+                <!-- Tab Contents -->
+                <div class="tab-panes">
+
+                    <!-- 1. OVERVIEW TAB -->
+                    <div class="tab-pane active" id="pane-overview">
+                        <!-- README Section -->
+                        <section class="readme-card">
+                            <div class="card-header">
+                                <span class="readme-file-name">
+                                    <i class="fa-solid fa-book-open icon-muted"></i>
+                                    kliwondev-arch / <span class="bold">README.md</span>
+                                </span>
+                                <i class="fa-solid fa-pencil edit-icon" title="Edit README"></i>
+                            </div>
+                            <div class="card-body markdown-body">
+                                <h2>Hi, I'm Kliwon Dev! <span class="wave-emoji">👋</span></h2>
+                                <p class="typewriter-container">
+                                    I am a coder who loves <span id="typewriter-text"></span><span
+                                        class="cursor-pipe">|</span>
+                                </p>
+
+                                <p>Welcome to my github page. I build specialized scripts, tiling window managers, and
+                                    fullstack applications with an emphasis on low overhead and rich visuals.</p>
+
+                                <div class="skills-grid">
+                                    <div class="skill-category">
+                                        <h3>Languages</h3>
+                                        <div class="skill-tags">
+                                            <span class="tag"><i class="fa-brands fa-rust"></i> Rust</span>
+                                            <span class="tag"><i class="fa-brands fa-golang"></i> Go</span>
+                                            <span class="tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+                                            <span class="tag"><i class="fa-solid fa-terminal"></i> Bash / Lua</span>
+                                        </div>
+                                    </div>
+                                    <div class="skill-category">
+                                        <h3>System & Tools</h3>
+                                        <div class="skill-tags">
+                                            <span class="tag"><i class="fa-brands fa-linux"></i> Arch Linux</span>
+                                            <span class="tag"><i class="fa-brands fa-docker"></i> Docker</span>
+                                            <span class="tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+                                            <span class="tag"><i class="fa-solid fa-network-wired"></i> Nginx</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Pinned Repositories Grid -->
+                        <section class="pinned-repos-section">
+                            <div class="section-title-row">
+                                <h2>Pinned Repositories</h2>
+                                <a href="#" class="customize-pinned">Customize your pins</a>
+                            </div>
+                            <div class="repos-grid" id="pinned-repos-grid">
+                                <!-- Generated Dynamically or Static with Dynamic Functionality -->
+                                <div class="repo-card" data-repo-id="arch-installer">
+                                    <div class="repo-card-header">
+                                        <div class="repo-card-title-wrap">
+                                            <i class="fa-regular fa-bookmark repo-icon"></i>
+                                            <a href="#" class="repo-name">arch-installer</a>
+                                            <span class="repo-visibility">Public</span>
+                                        </div>
+                                        <button class="btn-star" aria-label="Star this repository">
+                                            <i class="fa-regular fa-star"></i> <span class="star-text">Star</span>
+                                        </button>
+                                    </div>
+                                    <p class="repo-desc">A modular and customizable Arch Linux installer with a
+                                        user-friendly CLI configuration wizard.</p>
+                                    <div class="repo-meta">
+                                        <span class="repo-lang"><span class="lang-color lang-shell"></span>Shell</span>
+                                        <a href="#" class="meta-link"><i class="fa-regular fa-star"></i> <span
+                                                class="stars-count">482</span></a>
+                                        <a href="#" class="meta-link"><i class="fa-solid fa-code-fork"></i> 91</a>
+                                    </div>
+                                </div>
+
+                                <div class="repo-card" data-repo-id="kliwon-wm">
+                                    <div class="repo-card-header">
+                                        <div class="repo-card-title-wrap">
+                                            <i class="fa-regular fa-bookmark repo-icon"></i>
+                                            <a href="#" class="repo-name">kliwon-wm</a>
+                                            <span class="repo-visibility">Public</span>
+                                        </div>
+                                        <button class="btn-star" aria-label="Star this repository">
+                                            <i class="fa-regular fa-star"></i> <span class="star-text">Star</span>
+                                        </button>
+                                    </div>
+                                    <p class="repo-desc">A dynamic, keyboard-driven tiling window manager for Wayland
+                                        built with Rust and wlroots.</p>
+                                    <div class="repo-meta">
+                                        <span class="repo-lang"><span class="lang-color lang-rust"></span>Rust</span>
+                                        <a href="#" class="meta-link"><i class="fa-regular fa-star"></i> <span
+                                                class="stars-count">329</span></a>
+                                        <a href="#" class="meta-link"><i class="fa-solid fa-code-fork"></i> 34</a>
+                                    </div>
+                                </div>
+
+                                <div class="repo-card" data-repo-id="dotfiles">
+                                    <div class="repo-card-header">
+                                        <div class="repo-card-title-wrap">
+                                            <i class="fa-regular fa-bookmark repo-icon"></i>
+                                            <a href="#" class="repo-name">dotfiles</a>
+                                            <span class="repo-visibility">Public</span>
+                                        </div>
+                                        <button class="btn-star" aria-label="Star this repository">
+                                            <i class="fa-regular fa-star"></i> <span class="star-text">Star</span>
+                                        </button>
+                                    </div>
+                                    <p class="repo-desc">Personal configuration files (Hyprland, Waybar, Neovim, Kitty,
+                                        Fish) optimized for efficiency.</p>
+                                    <div class="repo-meta">
+                                        <span class="repo-lang"><span class="lang-color lang-lua"></span>Lua</span>
+                                        <a href="#" class="meta-link"><i class="fa-regular fa-star"></i> <span
+                                                class="stars-count">254</span></a>
+                                        <a href="#" class="meta-link"><i class="fa-solid fa-code-fork"></i> 58</a>
+                                    </div>
+                                </div>
+
+                                <div class="repo-card" data-repo-id="go-pack">
+                                    <div class="repo-card-header">
+                                        <div class="repo-card-title-wrap">
+                                            <i class="fa-regular fa-bookmark repo-icon"></i>
+                                            <a href="#" class="repo-name">go-pack</a>
+                                            <span class="repo-visibility">Public</span>
+                                        </div>
+                                        <button class="btn-star" aria-label="Star this repository">
+                                            <i class="fa-regular fa-star"></i> <span class="star-text">Star</span>
+                                        </button>
+                                    </div>
+                                    <p class="repo-desc">High-performance utility package and request multiplexer
+                                        library written in pure Go.</p>
+                                    <div class="repo-meta">
+                                        <span class="repo-lang"><span class="lang-color lang-go"></span>Go</span>
+                                        <a href="#" class="meta-link"><i class="fa-regular fa-star"></i> <span
+                                                class="stars-count">197</span></a>
+                                        <a href="#" class="meta-link"><i class="fa-solid fa-code-fork"></i> 18</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Contributions Calendar Section -->
+                        <section class="contributions-section">
+                            <div class="section-header">
+                                <h2>1,842 contributions in the last year</h2>
+                                <div class="calendar-settings">
+                                    <button class="btn-dropdown">Contribution settings <i
+                                            class="fa-solid fa-caret-down"></i></button>
+                                </div>
+                            </div>
+                            <div class="calendar-card">
+                                <div class="calendar-months">
+                                    <span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span>
+                                </div>
+                                <div class="calendar-body">
+                                    <div class="days-column">
+                                        <span>Mon</span>
+                                        <span>Wed</span>
+                                        <span>Fri</span>
+                                    </div>
+                                    <!-- Contribution calendar grid will be dynamically generated by Javascript -->
+                                    <div class="calendar-grid" id="calendar-grid"></div>
+                                </div>
+                                <div class="calendar-footer">
+                                    <a href="#" class="learn-contributions">Learn how we count contributions</a>
+                                    <div class="legend">
+                                        <span>Less</span>
+                                        <span class="legend-cell level-0"></span>
+                                        <span class="legend-cell level-1"></span>
+                                        <span class="legend-cell level-2"></span>
+                                        <span class="legend-cell level-3"></span>
+                                        <span class="legend-cell level-4"></span>
+                                        <span>More</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Calendar Tooltip -->
+                            <div id="calendar-tooltip" class="calendar-tooltip"></div>
+                        </section>
+                    </div>
+
+                    <!-- 2. REPOSITORIES TAB -->
+                    <div class="tab-pane" id="pane-repositories">
+                        <div class="repo-filter-row">
+                            <div class="search-input-wrapper">
+                                <input type="text" placeholder="Find a repository..." id="repo-search-input">
+                            </div>
+                            <div class="filter-dropdowns">
+                                <select id="filter-type">
+                                    <option value="all">Type: All</option>
+                                    <option value="public">Public</option>
+                                    <option value="sources">Sources</option>
+                                    <option value="forks">Forks</option>
+                                </select>
+                                <select id="filter-lang">
+                                    <option value="all">Language: All</option>
+                                    <option value="shell">Shell</option>
+                                    <option value="rust">Rust</option>
+                                    <option value="go">Go</option>
+                                    <option value="lua">Lua</option>
+                                    <option value="javascript">JavaScript</option>
+                                </select>
+                                <button class="btn btn-success" id="btn-new-repo">
+                                    <i class="fa-regular fa-bookmark"></i> New
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Active filters notice -->
+                        <div class="active-filters-notice" id="active-filters-notice" style="display: none;">
+                            <span class="filter-text"><strong id="filter-count">0</strong> results for repositories
+                                matching your search criteria.</span>
+                            <button class="clear-filters-btn" id="clear-filters-btn"><i class="fa-solid fa-xmark"></i>
+                                Clear filters</button>
+                        </div>
+
+                        <!-- Repository List -->
+                        <div class="repositories-list" id="repositories-list">
+                            <!-- JS will populate all repositories here -->
+                        </div>
+                    </div>
+
+                    <!-- 3. INTERACTIVE TERMINAL TAB -->
+                    <div class="tab-pane" id="pane-terminal">
+                        <div class="terminal-intro">
+                            <h3><i class="fa-solid fa-terminal"></i> Arch Linux Terminal Simulation</h3>
+                            <p>Interact directly with <code>kliwondev-arch</code>'s system shell. Type commands to
+                                discover information, project lists, and hidden features.</p>
+                        </div>
+                        <div class="terminal-container">
+                            <div class="terminal-titlebar">
+                                <div class="window-controls">
+                                    <span class="control-dot close"></span>
+                                    <span class="control-dot minimize"></span>
+                                    <span class="control-dot maximize"></span>
+                                </div>
+                                <div class="terminal-title">kliwon@arch-pc: ~</div>
+                                <div class="terminal-actions">
+                                    <button class="term-action-btn" id="btn-term-clear" title="Clear Terminal"><i
+                                            class="fa-solid fa-eraser"></i></button>
+                                </div>
+                            </div>
+                            <div class="terminal-body-content" id="terminal-body">
+                                <div class="terminal-output" id="terminal-output">
+                                    <!-- ASCII Art Welcome screen -->
+                                    <div class="ascii-welcome">
+                                        <pre class="ascii-logo">
+                  /\
+                 /  \
+                /\   \
+               /  __  \
+              /  (  )  \
+             /  (____)  \
+            /            \
+           /____________..\
+                                        </pre>
+                                        <div class="welcome-text">
+                                            <h4>Arch Linux (kliwondev-arch-os) v5.15.0-arch1-1</h4>
+                                            <p>Welcome to the interactive shell. Type <span
+                                                    class="term-highlight">help</span> to see available commands.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="terminal-input-line">
+                                    <span class="terminal-prompt">[kliwon@arch-pc ~]$</span>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="terminal-stdin" autofocus autocomplete="off"
+                                            spellcheck="false">
+                                        <span class="custom-cursor"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. ACTIVITY TAB -->
+                    <div class="tab-pane" id="pane-activity">
+                        <div class="activity-timeline-header">
+                            <h3>Contribution Activity</h3>
+                            <div class="activity-months-filter">
+                                <button class="btn-group-item active">All Time</button>
+                                <button class="btn-group-item">2026</button>
+                                <button class="btn-group-item">2025</button>
+                            </div>
+                        </div>
+
+                        <div class="activity-timeline" id="activity-timeline">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <i class="fa-brands fa-github icon-muted"></i>
+                <span>© 2026 GitHub, Inc. Customized for <strong>kliwondev-arch</strong></span>
+            </div>
+            <ul class="footer-links">
+                <li><a href="#">Terms</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Security</a></li>
+                <li><a href="#">Status</a></li>
+                <li><a href="#">Docs</a></li>
+                <li><a href="#">Contact GitHub</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">API</a></li>
+                <li><a href="#">Training</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Custom JS script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
